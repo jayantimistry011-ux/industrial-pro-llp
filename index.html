@@ -78,14 +78,15 @@
             display: inline-block;
             background: var(--accent);
             color: var(--white);
-            padding: 12px 30px;
+            padding: 14px 32px;
             text-decoration: none;
             border-radius: 5px;
             font-weight: bold;
             transition: background 0.3s;
             border: none;
             cursor: pointer;
-            font-size: 1rem;
+            font-size: 1.05rem;
+            line-height: 1.4;
         }
         .btn:hover {
             background: #bf4300;
@@ -209,16 +210,59 @@
         footer {
             background: #091929;
             color: #e2e8f0;
-            text-align: center;
-            padding: 30px 20px;
+            padding: 40px 5% 25px;
             font-size: 0.95rem;
             line-height: 1.8;
         }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            text-align: left;
+            padding-bottom: 25px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+            margin-bottom: 20px;
+        }
+        .footer-col h4 {
+            color: var(--accent);
+            margin-bottom: 10px;
+            font-size: 1.15rem;
+        }
+        .footer-col a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .footer-col a:hover {
+            color: var(--accent);
+            text-decoration: underline;
+        }
+        .footer-bottom {
+            text-align: center;
+            color: #94a3b8;
+            font-size: 0.9rem;
+        }
+        .footer-bottom span {
+            color: var(--white);
+            font-weight: 600;
+        }
         @media (max-width: 768px) {
-            header { flex-direction: column; text-align: center; }
-            nav { margin-top: 10px; }
-            nav a { margin: 0 10px; }
-            .hero h1 { font-size: 2rem; }
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+            nav {
+                margin-top: 10px;
+            }
+            nav a {
+                margin: 0 10px;
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .footer-grid {
+                text-align: center;
+            }
         }
     </style>
 </head>
@@ -227,15 +271,10 @@
     <!-- Header -->
     <header>
         <div class="logo">
-            <!-- White Circle IPL Logo -->
-            <svg width="54" height="54" viewBox="0 0 200 200" xmlns="http://w3.org">
-                <circle cx="100" cy="100" r="92" fill="none" stroke="#FFFFFF" stroke-width="5" />
-                <rect x="44" y="58" width="16" height="58" fill="#FFFFFF" />
-                <path d="M72 58 H110 C123 58 131 66 131 78 C131 90 123 98 110 98 H88 V116 H72 V58 Z M88 71 V85 H108 C113 85 116 82 116 78 C116 74 113 71 108 71 H88 Z" fill="#FFFFFF" />
-                <polygon points="72,72 88,72 72,94" fill="#2563EB" />
-                <polygon points="140,58 156,58 156,102 180,102 180,116 140,116" fill="#FFFFFF" />
-                <line x1="42" y1="127" x2="158" y2="127" stroke="#FFFFFF" stroke-width="3" />
-                <text x="100" y="144" font-family="Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle" letter-spacing="1.2">INDUSTRIAL PRO LLP</text>
+            <!-- Simple White Circle IPL Logo -->
+            <svg width="54" height="54" viewBox="0 0 100 100" xmlns="http://w3.org">
+                <circle cx="50" cy="50" r="45" fill="none" stroke="#FFFFFF" stroke-width="5" />
+                <text x="50" y="61" font-family="'Segoe UI', Arial, sans-serif" font-size="34" font-weight="bold" fill="#FFFFFF" text-anchor="middle" letter-spacing="1.5">IPL</text>
             </svg>
             <div>INDUSTRIAL PRO <span>LLP</span></div>
         </div>
@@ -251,7 +290,10 @@
     <section id="home" class="hero">
         <h1>Reliable Industrial Supplies & Engineering Solutions</h1>
         <p>Your trusted B2B partner for high-grade industrial hardware, safety equipment, tools, and MRO supplies with timely delivery.</p>
-        <a href="#contact" class="btn">Pro choice of Indians<br>Request a Quote</a>
+        <a href="#contact" class="btn">
+            Pro Choice of Indians<br>
+            Request a Quote
+        </a>
     </section>
 
     <!-- About Section -->
@@ -280,18 +322,3 @@
                 </div>
                 <div class="stat-box">
                     <h4>Best</h4>
-                    <p>Competitive Pricing</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Products Section -->
-    <section id="products" class="products">
-        <h2 class="section-title">Our Product Categories</h2>
-        <p class="section-subtitle">Comprehensive Range of Industrial & MRO Supplies</p>
-        <div class="product-grid">
-            <div class="product-card">
-                <h3>Power & Hand Tools</h3>
-                <p>Heavy-duty drills, grinders, wrenches, spanners, and precision workshop tools from leading brands.</p>
-            </div>
