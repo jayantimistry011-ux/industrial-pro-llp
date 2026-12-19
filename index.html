@@ -27,7 +27,7 @@
         header {
             background: var(--primary);
             color: var(--white);
-            padding: 1rem 5%;
+            padding: 0.8rem 5%;
             position: sticky;
             top: 0;
             z-index: 1000;
@@ -37,7 +37,10 @@
             box-shadow: 0 2px 10px rgba(0,0,0,0.2);
         }
         .logo {
-            font-size: 1.6rem;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 1.5rem;
             font-weight: bold;
             letter-spacing: 1px;
         }
@@ -56,8 +59,7 @@
         }
         /* Hero Section */
         .hero {
-            background: linear-gradient(rgba(15, 41, 66, 0.85), rgba(15, 41, 66, 0.85)), 
-                        url('https://unsplash.com') center/cover;
+            background: linear-gradient(rgba(15, 41, 66, 0.88), rgba(15, 41, 66, 0.88));
             color: var(--white);
             text-align: center;
             padding: 100px 20px;
@@ -206,10 +208,11 @@
         /* Footer */
         footer {
             background: #091929;
-            color: #94a3b8;
+            color: #e2e8f0;
             text-align: center;
-            padding: 20px;
-            font-size: 0.9rem;
+            padding: 30px 20px;
+            font-size: 0.95rem;
+            line-height: 1.8;
         }
         @media (max-width: 768px) {
             header { flex-direction: column; text-align: center; }
@@ -223,7 +226,19 @@
 
     <!-- Header -->
     <header>
-        <div class="logo">INDUSTRIAL PRO <span>LLP</span></div>
+        <div class="logo">
+            <!-- White Circle IPL Logo -->
+            <svg width="54" height="54" viewBox="0 0 200 200" xmlns="http://w3.org">
+                <circle cx="100" cy="100" r="92" fill="none" stroke="#FFFFFF" stroke-width="5" />
+                <rect x="44" y="58" width="16" height="58" fill="#FFFFFF" />
+                <path d="M72 58 H110 C123 58 131 66 131 78 C131 90 123 98 110 98 H88 V116 H72 V58 Z M88 71 V85 H108 C113 85 116 82 116 78 C116 74 113 71 108 71 H88 Z" fill="#FFFFFF" />
+                <polygon points="72,72 88,72 72,94" fill="#2563EB" />
+                <polygon points="140,58 156,58 156,102 180,102 180,116 140,116" fill="#FFFFFF" />
+                <line x1="42" y1="127" x2="158" y2="127" stroke="#FFFFFF" stroke-width="3" />
+                <text x="100" y="144" font-family="Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle" letter-spacing="1.2">INDUSTRIAL PRO LLP</text>
+            </svg>
+            <div>INDUSTRIAL PRO <span>LLP</span></div>
+        </div>
         <nav>
             <a href="#home">Home</a>
             <a href="#about">About Us</a>
@@ -236,7 +251,7 @@
     <section id="home" class="hero">
         <h1>Reliable Industrial Supplies & Engineering Solutions</h1>
         <p>Your trusted B2B partner for high-grade industrial hardware, safety equipment, tools, and MRO supplies with timely delivery.</p>
-        <a href="#contact" class="btn">Request a Quote</a>
+        <a href="#contact" class="btn">Pro choice of Indians<br>Request a Quote</a>
     </section>
 
     <!-- About Section -->
@@ -280,28 +295,3 @@
                 <h3>Power & Hand Tools</h3>
                 <p>Heavy-duty drills, grinders, wrenches, spanners, and precision workshop tools from leading brands.</p>
             </div>
-            <div class="product-card">
-                <h3>Industrial Safety (PPE)</h3>
-                <p>Safety helmets, industrial shoes, protective gloves, goggles, harnesses, and fire safety gear.</p>
-            </div>
-            <div class="product-card">
-                <h3>Fasteners & Hardware</h3>
-                <p>High-tensile bolts, nuts, washers, anchors, bearings, and custom industrial fittings.</p>
-            </div>
-            <div class="product-card">
-                <h3>Electrical & Automation</h3>
-                <p>Industrial cables, switchgear, motors, sensors, control panels, and LED industrial lighting.</p>
-            </div>
-            <div class="product-card">
-                <h3>Pneumatics & Hydraulics</h3>
-                <p>Valves, cylinders, hoses, fittings, air compressors, and pressure gauges.</p>
-
-            </div>
-            <div class="product-card">
-                <h3>Material Handling</h3>
-
-
-                For any query 
-                Please call on Mb no : 9926079803 , 9575584917
-
-                Desined by Jyanti Mistry  
